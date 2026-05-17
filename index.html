@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dulce Tentación – Pasteles de Costco & Más</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="nav-logo-text">D·T</span>
+    <span class="nav-name">Dulce Tentación</span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+    <li><a href="#menu" class="nav-link">Menú</a></li>
+    <li><a href="#pedido" class="nav-link">Hacer Pedido</a></li>
+    <li><a href="#" class="nav-link" id="authNavBtn">Mi Cuenta</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-icon cart-btn" id="cartBtn" aria-label="Carrito">
+      <i class="fas fa-shopping-bag"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hero-bg-text">DULCE</div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">✦ Pasteles de Costco & Más ✦</div>
+    <h1 class="hero-title">Dulce<br/><em>Tentación</em></h1>
+    <p class="hero-sub">La dulzura que siempre quisiste, ahora más cerca de ti.<br/>Pasteles Costco, bebidas, snacks y mucho más.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">Ver Menú</a>
+      <a href="#pedido" class="btn-ghost">Hacer Pedido</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="cake-orbit">
+      <div class="cake-center">🎂</div>
+      <div class="orbit-ring">
+        <span class="orbit-item" style="--i:0">🍰</span>
+        <span class="orbit-item" style="--i:1">🧁</span>
+        <span class="orbit-item" style="--i:2">🥂</span>
+        <span class="orbit-item" style="--i:3">☕</span>
+        <span class="orbit-item" style="--i:4">🍫</span>
+        <span class="orbit-item" style="--i:5">🧃</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Desliza</span>
+    <i class="fas fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<section class="info-strip" id="contacto">
+  <div class="info-cards">
+    <div class="info-card">
+      <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+      <div class="info-text">
+        <h4>Contáctanos</h4>
+        <p><a href="tel:5858651834">58-58-65-18-34</a></p>
+        <p><a href="https://wa.me/525858651834" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></p>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div class="info-text">
+        <h4>Ubicación</h4>
+        <p>Tu tienda de confianza</p>
+        <p class="small">Pickup disponible en tienda</p>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="info-icon"><i class="fas fa-clock"></i></div>
+      <div class="info-text">
+        <h4>Horario</h4>
+        <p>Lun – Sáb: 9am – 8pm</p>
+        <p>Dom: 10am – 6pm</p>
+      </div>
+    </div>
+    <div class="info-card featured-card">
+      <div class="info-icon"><i class="fas fa-star"></i></div>
+      <div class="info-text">
+        <h4>Productos Estrella</h4>
+        <p>Pasteles Costco 🎂</p>
+        <p>Mimosa de Naranja 🍊</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENÚ -->
+<section id="menu" class="menu-section">
+  <div class="section-header">
+    <div class="section-line"></div>
+    <span class="section-tag">Lo que tenemos</span>
+    <h2 class="section-title">Nuestro Menú</h2>
+    <p class="section-sub">Escoge de nuestra deliciosa selección</p>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="menu-tabs" id="menuTabs">
+    <button class="tab-btn active" data-tab="pasteles">🎂 Pasteles</button>
+    <button class="tab-btn" data-tab="bebidas-frias">🧊 Bebidas Frías</button>
+    <button class="tab-btn" data-tab="cafe-caliente">☕ Café Caliente</button>
+    <button class="tab-btn" data-tab="cafe-frio">🧋 Café Frío</button>
+    <button class="tab-btn" data-tab="congelados">❄️ Congelados</button>
+    <button class="tab-btn" data-tab="snacks">🍿 Snacks</button>
+    <button class="tab-btn" data-tab="chocolates">🍫 Chocolates</button>
+    <button class="tab-btn" data-tab="temporada">🌸 Temporada</button>
+    <button class="tab-btn" data-tab="mimosa">🥂 Mimosa</button>
+  </div>
+
+  <div class="menu-panels" id="menuPanels">
+    <div class="menu-panel active" id="tab-pasteles">
+      <div class="panel-note">🎂 Pasteles originales de <strong>Costco</strong> — elige tu presentación</div>
+      <div class="menu-grid" id="grid-pasteles"></div>
+    </div>
+    <div class="menu-panel" id="tab-bebidas-frias">
+      <div class="menu-grid" id="grid-bebidas-frias"></div>
+    </div>
+    <div class="menu-panel" id="tab-cafe-caliente">
+      <div class="menu-grid" id="grid-cafe-caliente"></div>
+    </div>
+    <div class="menu-panel" id="tab-cafe-frio">
+      <div class="menu-grid" id="grid-cafe-frio"></div>
+    </div>
+    <div class="menu-panel" id="tab-congelados">
+      <div class="menu-grid" id="grid-congelados"></div>
+    </div>
+    <div class="menu-panel" id="tab-snacks">
+      <div class="menu-grid" id="grid-snacks"></div>
+    </div>
+    <div class="menu-panel" id="tab-chocolates">
+      <div class="menu-grid" id="grid-chocolates"></div>
+    </div>
+    <div class="menu-panel" id="tab-temporada">
+      <div class="menu-grid" id="grid-temporada"></div>
+    </div>
+    <div class="menu-panel" id="tab-mimosa">
+      <div class="menu-grid" id="grid-mimosa"></div>
+    </div>
+  </div>
+
+  <div class="off-menu-banner">
+    <div class="off-menu-content">
+      <span class="off-menu-icon">🛒</span>
+      <div>
+        <h3>¿Quieres algo que no está en el menú?</h3>
+        <p>Mándanos foto del producto de Costco y lo conseguimos para ti.</p>
+      </div>
+      <a href="#pedido" class="btn-primary">Pedir ahora</a>
+    </div>
+  </div>
+</section>
+
+<!-- PEDIDO -->
+<section id="pedido" class="order-section">
+  <div class="section-header">
+    <div class="section-line"></div>
+    <span class="section-tag">Sin complicaciones</span>
+    <h2 class="section-title">Haz tu Pedido</h2>
+    <p class="section-sub">Pickup en tienda — tú decides la hora</p>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="order-layout">
+    <div class="cart-panel">
+      <h3 class="cart-title"><i class="fas fa-shopping-bag"></i> Tu Carrito</h3>
+      <div id="cartItems" class="cart-items">
+        <div class="cart-empty">
+          <span>🎂</span>
+          <p>Agrega productos desde el menú</p>
+        </div>
+      </div>
+
+      <div class="off-menu-form">
+        <h4>Producto fuera del menú</h4>
+        <label>Descripción / Link del producto</label>
+        <input type="text" id="offMenuDesc" placeholder="Ej: Rollos de Canela Kirkland..."/>
+        <label>Foto del producto (opcional)</label>
+        <input type="file" id="offMenuPhoto" accept="image/*" class="file-input"/>
+        <button class="btn-secondary small" id="addOffMenu">+ Agregar al pedido</button>
+      </div>
+
+      <div class="cart-total">
+        <span>Total estimado:</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+    </div>
+
+    <div class="order-form-panel" id="orderFormPanel">
+      <div id="guestOrderNotice" class="guest-notice">
+        <i class="fas fa-info-circle"></i>
+        <span>Inicia sesión o crea una cuenta para rastrear tus pedidos, o continúa como invitado.</span>
+        <div class="guest-notice-btns">
+          <button class="btn-secondary small" id="openLoginFromOrder">Iniciar sesión</button>
+          <button class="btn-outline small" id="continueGuest">Continuar como invitado</button>
+        </div>
+      </div>
+
+      <form id="orderForm" class="order-form">
+        <h3>Datos del pedido</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre completo *</label>
+            <input type="text" id="orderName" required placeholder="Tu nombre"/>
+          </div>
+          <div class="form-group">
+            <label>Teléfono *</label>
+            <input type="tel" id="orderPhone" required placeholder="10 dígitos"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Hora de pickup *</label>
+          <input type="time" id="orderTime" required min="09:00" max="20:00"/>
+          <span class="hint">Horario: 9:00am – 8:00pm (Dom hasta 6pm)</span>
+        </div>
+        <div class="form-group">
+          <label>Notas adicionales</label>
+          <textarea id="orderNotes" placeholder="Personalización, alergias, etc..." rows="3"></textarea>
+        </div>
+        <div class="form-group" id="offMenuFilesPreview"></div>
+        <button type="submit" class="btn-primary full" id="submitOrder">
+          <i class="fas fa-check-circle"></i> Confirmar Pedido
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-deco">✦ ✦ ✦</div>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo-text">D·T</span>
+      <div>
+        <h3>Dulce Tentación</h3>
+        <p>Dulce Tentación y Algo Más</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#pedido">Pedido</a>
+      <a href="https://wa.me/525858651834" target="_blank">WhatsApp</a>
+    </div>
+    <p class="footer-copy">© 2025 Dulce Tentación. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- AUTH MODAL -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal auth-modal">
+    <button class="modal-close" id="closeAuth"><i class="fas fa-times"></i></button>
+    <div class="modal-tabs">
+      <button class="modal-tab active" data-modal-tab="login">Iniciar Sesión</button>
+      <button class="modal-tab" data-modal-tab="register">Crear Cuenta</button>
+    </div>
+    <div class="modal-panel active" id="loginPanel">
+      <div class="modal-icon">🎂</div>
+      <h2>¡Bienvenida de vuelta!</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Correo electrónico</label>
+          <input type="email" id="loginEmail" required placeholder="tu@correo.com"/>
+        </div>
+        <div class="form-group">
+          <label>Contraseña</label>
+          <input type="password" id="loginPass" required placeholder="••••••••"/>
+        </div>
+        <button type="submit" class="btn-primary full">Entrar</button>
+      </form>
+      <p class="modal-switch">¿No tienes cuenta? <a href="#" id="goRegister">Regístrate</a></p>
+      <hr class="divider"/>
+      <button class="btn-worker" id="workerLoginBtn"><i class="fas fa-briefcase"></i> Acceso Trabajadores</button>
+    </div>
+    <div class="modal-panel" id="registerPanel">
+      <div class="modal-icon">✨</div>
+      <h2>Crear Cuenta</h2>
+      <form id="registerForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre</label>
+            <input type="text" id="regName" required placeholder="Tu nombre"/>
+          </div>
+          <div class="form-group">
+            <label>Teléfono</label>
+            <input type="tel" id="regPhone" placeholder="10 dígitos"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Correo electrónico</label>
+          <input type="email" id="regEmail" required placeholder="tu@correo.com"/>
+        </div>
+        <div class="form-group">
+          <label>Contraseña</label>
+          <input type="password" id="regPass" required placeholder="Mínimo 6 caracteres"/>
+        </div>
+        <button type="submit" class="btn-primary full">Crear cuenta</button>
+      </form>
+      <p class="modal-switch">¿Ya tienes cuenta? <a href="#" id="goLogin">Iniciar sesión</a></p>
+    </div>
+  </div>
+</div>
+
+<!-- WORKER LOGIN MODAL -->
+<div class="modal-overlay" id="workerModal">
+  <div class="modal worker-modal">
+    <button class="modal-close" id="closeWorker"><i class="fas fa-times"></i></button>
+    <div class="modal-icon">👔</div>
+    <h2>Acceso Trabajadores</h2>
+    <form id="workerForm">
+      <div class="form-group">
+        <label>Usuario</label>
+        <input type="text" id="workerUser" required placeholder="usuario"/>
+      </div>
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input type="password" id="workerPass" required placeholder="••••••••"/>
+      </div>
+      <button type="submit" class="btn-primary full">Entrar como Trabajador</button>
+    </form>
+    <p class="hint center">Usuario demo: <strong>admin</strong> / Contraseña: <strong>dulce2025</strong></p>
+  </div>
+</div>
+
+<!-- WORKER DASHBOARD -->
+<div class="modal-overlay full-modal" id="workerDashboard">
+  <div class="dashboard">
+    <div class="dashboard-header">
+      <div class="dashboard-brand">
+        <span class="dash-logo">D·T</span>
+        <h2>Panel de Pedidos</h2>
+      </div>
+      <div class="dashboard-actions">
+        <span id="dashboardDate"></span>
+        <button class="btn-secondary small" id="closeDashboard">Cerrar</button>
+      </div>
+    </div>
+    <div class="dashboard-filters">
+      <button class="dash-filter active" data-filter="all">Todos</button>
+      <button class="dash-filter" data-filter="pending">⏳ Pendientes</button>
+      <button class="dash-filter" data-filter="ready">✅ Listos</button>
+      <button class="dash-filter" data-filter="delivered">📦 Entregados</button>
+    </div>
+    <div id="ordersList" class="orders-list"></div>
+  </div>
+</div>
+
+<!-- CONFIRM MODAL -->
+<div class="modal-overlay" id="confirmModal">
+  <div class="modal confirm-modal">
+    <div class="confirm-icon">🎉</div>
+    <h2>¡Pedido Confirmado!</h2>
+    <p id="confirmMsg"></p>
+    <div class="confirm-details" id="confirmDetails"></div>
+    <button class="btn-primary full" id="closeConfirm">¡Perfecto!</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
